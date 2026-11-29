@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tickets and Fast-Pass | Zephyr Parks</title>
+<meta name="description" content="Book tickets for Zephyr Land theme park and Lagoon Cove water park, and reserve Fast-Pass ride windows online.">
+<meta name="theme-color" content="#C8401D">
+<meta property="og:title" content="Tickets and Fast-Pass | Zephyr Parks">
+<meta property="og:description" content="Book tickets for Zephyr Land theme park and Lagoon Cove water park, and reserve Fast-Pass ride windows online.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce">Weekend peak pricing applies on Saturdays and Sundays · Lagoon Cove is closed on Tuesdays</div>
+<header class="site-head">
+  <div class="wrap top">
+    <a class="brand" href="#/home" aria-label="Zephyr Parks home">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+        <circle cx="19" cy="19" r="18" fill="var(--surface)" stroke="var(--line)"/>
+        <path d="M5 22c4-9 9-9 12 0s8 9 12 0" fill="none" stroke="var(--theme)" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M6 28c3-4 6-4 8 0s5 4 8 0 5-4 8 0" fill="none" stroke="var(--water)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>Zephyr Parks<small>Zephyr Land &amp; Lagoon Cove</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="#/home" data-page="home">Home</a><a href="#/parks" data-page="parks">Parks & rides</a><a href="#/plan" data-page="plan">Plan your visit</a><a href="#/faq" data-page="faq">FAQ & policies</a>
+      <a href="#/passes" id="tab-passes">My passes<span class="badge" id="badge" hidden>0</span></a>
+      <a class="btn sm" id="nav-book" href="#/book" data-page="book">Book tickets</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+<div class="page" id="page-home" data-page="home">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero-copy">
+      <h1 id="hero-h">Book the day. <em>Skip the queue.</em></h1>
+      <p>Buy entry for the theme park, the water park or both, then reserve a Fast-Pass time window for the rides you care about.</p>
+      <div class="cta"><a class="btn" href="#/book">Book tickets</a><a class="btn alt" href="#/parks">Explore the rides</a></div>
+      <div class="status" id="status" aria-live="polite"></div>
+    </div>
+    <img class="scene" src="assets/park-scene.svg" width="1200" height="520" alt="Illustration of a ferris wheel, a swinging pirate ship, a roller coaster and a water slide">
+  </section>
+  <section class="info" aria-labelledby="how-h">
+    <h2 class="sec-h" id="how-h">How it works</h2>
+    <div class="plan-grid">
+      <article class="card"><h3>1. Choose tickets</h3><p>Pick Zephyr Land, Lagoon Cove or a combo, choose a date from the crowd forecast and add your visitors.</p></article>
+      <article class="card"><h3>2. Reserve Fast-Pass</h3><p>Pick a time window for each ride you want. Book any three rides and save 15% on Fast-Passes.</p></article>
+      <article class="card"><h3>3. Pay and scan in</h3><p>Pay by UPI, card or net banking and get a QR code. Show it at the gate and at each Fast-Pass lane.</p></article>
+    </div>
+  </section>
+  <section class="info" aria-labelledby="two-h">
+    <h2 class="sec-h" id="two-h">Two parks, one booking</h2>
+    <div class="park-cards">
+      <article class="card pc pc-theme"><span class="chip theme" style="justify-self:start">Theme park</span><h3>Zephyr Land</h3><p>Coasters, a 62 m free-fall tower and a night parade.</p><p class="hrs">10:00 – 19:00, every day · Adult from ₹1,499</p><a class="btn" href="#/book?park=theme">Book Zephyr Land</a></article>
+      <article class="card pc pc-water"><span class="chip water" style="justify-self:start">Water park</span><h3>Lagoon Cove</h3><p>Wave pool, tube slides and a 600 m lazy river.</p><p class="hrs">10:00 – 18:00, closed Tuesdays · Adult from ₹1,199</p><a class="btn" href="#/book?park=water">Book Lagoon Cove</a></article>
+    </div>
+    <p class="note"><a href="#/parks">See every ride, thrill level and height limit →</a></p>
+  </section>
+</div>
+<div class="page" id="page-book" data-page="book" hidden>
+<img class="band" src="assets/park-scene.svg" alt="" width="1200" height="520"><div class="page-head"><h1 class="sec-h">Book your visit</h1></div>
+  <section id="book" class="book" aria-label="Booking">
+    <nav class="steps" id="stepper" aria-label="Booking steps"></nav>
+    <div class="shell" id="shell">
+      <div class="panel" id="panel"></div>
+      <aside id="summary" aria-label="Order summary"></aside>
+    </div>
+    <noscript><p class="alert">Booking needs JavaScript. Please enable it in your browser.</p></noscript>
+  </section>
+</div>
+<div class="page" id="page-parks" data-page="parks" hidden>
+<img class="band" src="assets/park-scene.svg" alt="" width="1200" height="520"><div class="page-head"><h1 class="sec-h">Parks and rides</h1><p class=lead>Two parks, ten rides. Every ride can be reserved with a Fast-Pass.</p></div><section class="info" id="parks"><div class="park-cards" id="park-cards"></div></section>
+</div>
+<div class="page" id="page-plan" data-page="plan" hidden>
+<img class="band" src="assets/park-scene.svg" alt="" width="1200" height="520"><div class="page-head"><h1 class="sec-h">Plan your visit</h1></div><section class="info" id="plan" aria-labelledby="plan-h">
+        <div class="plan-grid">
+      <article class="card"><h3>Opening hours</h3>
+        <p><b>Zephyr Land</b> 10:00 – 19:00, every day.<br><b>Lagoon Cove</b> 10:00 – 18:00, closed on Tuesdays.<br>Last entry is one hour before closing.</p></article>
+      <article class="card"><h3>Getting here</h3>
+        <p>Zephyr Parks, Entertainment District, Phagwara, Punjab.<br>Free parking for cars and two-wheelers. Shuttle from the main gate to both parks every 10 minutes.</p></article>
+      <article class="card"><h3>What to bring</h3>
+        <p>Your booking code (printed or on your phone), a photo ID for seniors, swimwear and a change of clothes for Lagoon Cove. Sunscreen and a cap are a good idea.</p></article>
+      <article class="card"><h3>Not allowed</h3>
+        <p>Outside food and drinks, glass bottles, drones, sharp objects and smoking. Bags are checked at the gate.</p></article>
+      <article class="card"><h3>Accessibility</h3>
+        <p>Step-free entry, wheelchair-friendly paths and accessible restrooms at both parks. Ask a guest helper about ride access.</p></article>
+      <article class="card"><h3>Guest help</h3>
+        <p>Open 10:00 – 18:00 at the main gate and by email at <a href="mailto:help@zephyrparks.example">help@zephyrparks.example</a>. Quote your booking code.</p></article>
+    </div>
+  </section>
+</div>
+<div class="page" id="page-faq" data-page="faq" hidden>
+<img class="band" src="assets/park-scene.svg" alt="" width="1200" height="520"><div class="page-head"><h1 class="sec-h">Frequently asked questions</h1></div><section class="info" id="faq" aria-labelledby="faq-h">
+        <details><summary>What is a Fast-Pass?</summary><p>A Fast-Pass reserves a 1-hour window for one ride. You enter the shorter Fast-Pass lane (about 5 minutes) instead of the standby queue. It is priced per rider and is valid only on the booked date.</p></details>
+    <details><summary>How many Fast-Passes can I book?</summary><p>One window per ride, and two rides cannot start at the same time so you have time to walk between them. Book any 3 or more rides and 15% is taken off the Fast-Pass total.</p></details>
+    <details><summary>Are there height or age rules?</summary><p>Yes. Each ride lists its minimum height, and it is checked at the ride entrance. Children aged 3 to 12 can only ride the family-friendly attractions. Children under 3 enter free.</p></details>
+    <details><summary>Why is Lagoon Cove closed on Tuesdays?</summary><p>The water park is closed every Tuesday for cleaning and maintenance. Water park and combo tickets cannot be booked on those dates. Zephyr Land is open daily.</p></details>
+    <details><summary>Can I cancel my booking?</summary><p>Yes, from My passes. Cancel at least 24 hours before 10:00 on the visit date for a full refund. Later cancellations are not refundable.</p></details>
+    <details><summary>How do I enter the park?</summary><p>Show the QR code from your confirmation (on your phone or printed) at the gate and at each Fast-Pass lane, within 15 minutes of your window.</p></details>
+  </section><section class="info" id="policies" aria-labelledby="pol-h">
+    <h2 class="sec-h" id="pol-h">Terms and park policies</h2>
+    <ul>
+      <li><b>Validity.</b> Tickets and Fast-Passes are valid only for the selected date and cannot be transferred.</li>
+      <li><b>Cancellation.</b> Free cancellation until 24 hours before the park opens (10:00) on the visit date. After that the booking is non-refundable.</li>
+      <li><b>Fast-Pass.</b> Arrive within 15 minutes of your window. Late arrivals may be moved to the standby queue.</li>
+      <li><b>Safety.</b> Height and health restrictions apply on every ride. Staff decisions at the ride entrance are final.</li>
+      <li><b>Lagoon Cove.</b> Swimwear is mandatory in the pools and slides. Outside food is not allowed inside either park.</li>
+      <li><b>Pricing.</b> Prices are in Indian rupees. Saturdays and Sundays carry a 15% peak surcharge. GST at 18% is added at checkout.</li>
+    </ul>
+  </section>
+</div>
+  <footer class="site-foot">
+    <div><b>Zephyr Parks</b><p>Zephyr Land theme park and Lagoon Cove water park. One booking, two parks.</p></div>
+    <div><b>Explore</b><p><a href="#/parks">Parks &amp; rides</a><br><a href="#/plan">Plan your visit</a><br><a href="#/book">Book tickets</a></p></div>
+    <div><b>Help</b><p><a href="#/faq">FAQ</a> · <a href="#/policies">Terms and policies</a><br>Guest help: 10:00 – 18:00<br><a href="mailto:help@zephyrparks.example">help@zephyrparks.example</a></p></div>
+    <p class="demo-note">Student demo project. No real payment is taken, no emails are sent, and bookings are saved only in this browser.</p>
+  </footer>
+</div>
+</main>
+<div class="dock" id="dock" hidden></div>
+<script src="js/qrcode.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
