@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9F5"/><stop offset=".55" stop-color="#9AD8FF"/><stop offset="1" stop-color="#FFE9C7"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6B0"/><stop offset=".45" stop-color="#FFD24D"/><stop offset="1" stop-color="#FFD24D" stop-opacity="0"/></radialGradient>
+  <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CCB7A"/><stop offset="1" stop-color="#4FA760"/></linearGradient>
+  <linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5DB868"/><stop offset="1" stop-color="#2F8A4F"/></linearGradient>
+  <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DB35F"/><stop offset="1" stop-color="#2B8647"/></linearGradient>
+  <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FE0F2"/><stop offset="1" stop-color="#0A8FC0"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C9D6DF"/><stop offset="1" stop-color="#7F93A3"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A55"/><stop offset="1" stop-color="#C8401D"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FD0F0"/><stop offset="1" stop-color="#0A7C9E"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F29E1F"/></linearGradient>
+  <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B78BFF"/><stop offset="1" stop-color="#6B3FD1"/></linearGradient>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#0E2533" flood-opacity=".28"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  <g id="cloud"><ellipse cx="0" cy="0" rx="62" ry="20" fill="#fff"/><ellipse cx="-30" cy="-14" rx="32" ry="22" fill="#fff"/><ellipse cx="14" cy="-22" rx="38" ry="28" fill="#fff"/><ellipse cx="45" cy="-6" rx="26" ry="18" fill="#fff"/><ellipse cx="0" cy="12" rx="70" ry="10" fill="#DDEFFB" opacity=".7"/></g>
+  <g id="tree"><rect x="-5" y="-6" width="10" height="46" rx="4" fill="#8A5A3A"/><circle cx="0" cy="-28" r="30" fill="#2E9A53"/><circle cx="-18" cy="-14" r="22" fill="#3BB062"/><circle cx="18" cy="-16" r="22" fill="#25894A"/><circle cx="-6" cy="-38" r="14" fill="#56C77C" opacity=".8"/></g>
+  <g id="gondola"><line x1="0" y1="0" x2="0" y2="8" stroke="#52606B" stroke-width="2"/><rect x="-11" y="8" width="22" height="20" rx="6" fill="currentColor" stroke="#0E2533" stroke-opacity=".25"/><rect x="-8" y="12" width="16" height="7" rx="2" fill="#fff" opacity=".75"/></g>
+</defs>
+
+<rect width="1200" height="520" fill="url(#sky)"/>
+<circle cx="1010" cy="92" r="120" fill="url(#sun)"/>
+<circle cx="1010" cy="92" r="36" fill="#FFE27A"/>
+
+<!-- drifting clouds -->
+<g opacity=".95"><use href="#cloud"><animateTransform attributeName="transform" type="translate" values="-150 70;1350 70" dur="110s" repeatCount="indefinite"/></use></g>
+<g opacity=".9"><use href="#cloud" transform="scale(.7)"><animateTransform attributeName="transform" type="translate" additive="sum" values="-100 170;1700 170" dur="150s" begin="-60s" repeatCount="indefinite"/></use></g>
+<g opacity=".85"><use href="#cloud"><animateTransform attributeName="transform" type="translate" values="-250 150;1250 150" dur="130s" begin="-90s" repeatCount="indefinite"/></use></g>
+
+<!-- hills -->
+<path d="M0 330C140 270 260 290 380 320S620 300 760 270 1050 280 1200 320V520H0z" fill="url(#hillA)"/>
+<path d="M0 380C170 330 300 370 470 365S800 320 960 350 1130 360 1200 345V520H0z" fill="url(#hillB)"/>
+
+<!-- far buildings: castle -->
+<g transform="translate(470 270)" opacity=".95">
+  <rect x="0" y="40" width="110" height="60" fill="#F6E3D3"/><rect x="-14" y="20" width="30" height="80" fill="#F0D2BC"/><rect x="94" y="20" width="30" height="80" fill="#F0D2BC"/><rect x="40" y="0" width="30" height="100" fill="#F6E3D3"/>
+  <path d="M-18 22L1 -8 20 22zM90 22l19-30 19 30zM36 2l19-34 19 34z" fill="url(#red)"/>
+  <rect x="48" y="66" width="14" height="34" rx="7" fill="#7A4B35"/>
+</g>
+
+<!-- water slide tower + tube -->
+<g filter="url(#sh)">
+  <rect x="318" y="150" width="14" height="240" fill="#FFFFFF" opacity=".0"/>
+  <path d="M360 395V170M400 395V170" stroke="#9FB3C1" stroke-width="7"/>
+  <path d="M360 230H400M360 290H400M360 350H400" stroke="#B7C7D2" stroke-width="5"/>
+  <rect x="345" y="150" width="70" height="26" rx="6" fill="url(#gold)"/>
+</g>
+<path d="M395 168C520 150 520 230 440 244S320 270 380 305S520 330 470 388" fill="none" stroke="#0A5D82" stroke-width="22" stroke-linecap="round"/>
+<path d="M395 168C520 150 520 230 440 244S320 270 380 305S520 330 470 388" fill="none" stroke="url(#blue)" stroke-width="17" stroke-linecap="round"/>
+<path d="M395 163C520 145 518 226 440 239S320 266 380 300S518 325 468 382" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+
+<!-- ferris wheel -->
+<g transform="translate(200 250)" filter="url(#sh)">
+  <path d="M0 0L-62 150M0 0L62 150" stroke="url(#metal)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M-62 150H62" stroke="#7F93A3" stroke-width="6"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/>
+    <circle r="132" fill="none" stroke="url(#metal)" stroke-width="7"/>
+    <circle r="92" fill="none" stroke="#C9D6DF" stroke-width="4"/>
+    <g stroke="#C9D6DF" stroke-width="3"><path d="M0-132V132M-132 0H132M-93-93L93 93M93-93L-93 93"/></g>
+    <g>
+      <g transform="translate(0 -132)" color="#FF7A55"><g><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(93 -93)" color="#FFD24D"><g><animateTransform attributeName="transform" type="rotate" from="-45" to="-405" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(132 0)" color="#4FD0F0"><g><animateTransform attributeName="transform" type="rotate" from="-90" to="-450" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(93 93)" color="#B78BFF"><g><animateTransform attributeName="transform" type="rotate" from="-135" to="-495" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(0 132)" color="#FF7A55"><g><animateTransform attributeName="transform" type="rotate" from="-180" to="-540" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(-93 93)" color="#FFD24D"><g><animateTransform attributeName="transform" type="rotate" from="-225" to="-585" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(-132 0)" color="#4FD0F0"><g><animateTransform attributeName="transform" type="rotate" from="-270" to="-630" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+      <g transform="translate(-93 -93)" color="#B78BFF"><g><animateTransform attributeName="transform" type="rotate" from="-315" to="-675" dur="70s" repeatCount="indefinite"/><use href="#gondola"/></g></g>
+    </g>
+  </g>
+  <circle r="16" fill="url(#gold)" stroke="#B87714" stroke-width="3"/>
+</g>
+
+<!-- pirate-ship jhula (pendulum swing) -->
+<g transform="translate(640 0)" filter="url(#sh)">
+  <path d="M-80 405L0 170L80 405" fill="none" stroke="url(#metal)" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M-48 330H48" stroke="#9FB3C1" stroke-width="6"/>
+  <rect x="-16" y="160" width="32" height="20" rx="8" fill="url(#gold)"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-38 0 170;38 0 170;-38 0 170" keyTimes="0;.5;1" dur="6s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>
+    <path d="M-3 170V318M3 170V318" stroke="#52606B" stroke-width="5"/>
+    <path d="M-86 318H86C80 352 52 372 0 372S-80 352-86 318z" fill="url(#red)" stroke="#8D2B10" stroke-width="3"/>
+    <path d="M-80 328H80" stroke="#FFE27A" stroke-width="5"/>
+    <g fill="#fff" stroke="#0E2533" stroke-opacity=".3"><circle cx="-44" cy="318" r="9"/><circle cx="-14" cy="316" r="9"/><circle cx="16" cy="316" r="9"/><circle cx="46" cy="318" r="9"/></g>
+    <g fill="#FFD24D"><circle cx="-44" cy="313" r="4"/><circle cx="-14" cy="311" r="4"/><circle cx="16" cy="311" r="4"/><circle cx="46" cy="313" r="4"/></g>
+    <path d="M-86 318l-14-18h26zM86 318l14-18h-26z" fill="#8D2B10"/>
+  </g>
+</g>
+
+<!-- roller coaster -->
+<g>
+  <path d="M820 424V382M870 424V230M920 424V300M980 424V382M1030 424V270M1090 424V360M1140 424V312" stroke="#6B7C89" stroke-width="6"/>
+  <path d="M760 400C810 400 820 208 880 208S940 372 990 372S1010 238 1060 238S1100 358 1210 316" fill="none" stroke="#0E2533" stroke-width="11" stroke-linecap="round"/>
+  <path d="M760 400C810 400 820 208 880 208S940 372 990 372S1010 238 1060 238S1100 358 1210 316" fill="none" stroke="url(#red)" stroke-width="6" stroke-linecap="round"/>
+  <g filter="url(#sh)">
+    <g>
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" path="M760 400C810 400 820 208 880 208S940 372 990 372S1010 238 1060 238S1100 358 1210 316"/>
+      <rect x="-22" y="-20" width="20" height="14" rx="5" fill="url(#gold)"/><rect x="2" y="-20" width="20" height="14" rx="5" fill="url(#purple)"/><rect x="26" y="-20" width="20" height="14" rx="5" fill="url(#blue)"/>
+      <circle cx="-12" cy="-24" r="4" fill="#FFD9B0"/><circle cx="12" cy="-24" r="4" fill="#FFD9B0"/><circle cx="36" cy="-24" r="4" fill="#FFD9B0"/>
+    </g>
+  </g>
+</g>
+
+<!-- foreground lawn, pool, path -->
+<path d="M0 420C200 400 420 430 640 425S1000 410 1200 425V520H0z" fill="url(#lawn)"/>
+<path d="M560 520C620 470 760 450 900 520z" fill="#F2D9A8"/>
+<path d="M600 520C650 482 760 470 860 520z" fill="#F8E7C2"/>
+<g filter="url(#sh)">
+  <path d="M40 470C60 440 330 432 400 452S470 500 420 510S120 520 60 505S28 490 40 470z" fill="#EAF6FA"/>
+  <path d="M52 472C80 450 320 444 386 458S446 496 410 502S130 510 74 498S44 486 52 472z" fill="url(#pool)"/>
+  <path d="M80 478q30-8 60 0t60 0 60 0 60 0" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"><animateTransform attributeName="transform" type="translate" values="0 0;-30 0;0 0" dur="4s" repeatCount="indefinite"/></path>
+  <path d="M110 492q30-8 60 0t60 0 60 0" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3"><animateTransform attributeName="transform" type="translate" values="0 0;30 0;0 0" dur="5s" repeatCount="indefinite"/></path>
+  <circle cx="300" cy="474" r="14" fill="none" stroke="#FF7A55" stroke-width="7"/><circle cx="300" cy="474" r="14" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 14"/>
+</g>
+
+<!-- trees -->
+<use href="#tree" transform="translate(60 410) scale(.9)"/>
+<use href="#tree" transform="translate(500 420) scale(.8)"/>
+<use href="#tree" transform="translate(740 424) scale(.75)"/>
+<use href="#tree" transform="translate(1130 430) scale(1.05)"/>
+<use href="#tree" transform="translate(1050 440) scale(.8)"/>
+
+<!-- entrance arch + bunting -->
+<g filter="url(#sh)"><path d="M905 520V455M1005 520V455" stroke="#fff" stroke-width="9"/><rect x="890" y="430" width="130" height="30" rx="8" fill="url(#red)"/><text x="955" y="452" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-weight="800" font-size="17" fill="#fff" letter-spacing="1.5">ZEPHYR</text></g>
+<path d="M0 40Q300 90 600 40T1200 40" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+<g>
+  <g fill="#FF7A55"><path d="M60 58l14 0-7 20z"/><path d="M240 66l14 0-7 20z"/><path d="M420 62l14 0-7 20z"/><path d="M780 62l14 0-7 20z"/><path d="M960 66l14 0-7 20z"/><path d="M1140 58l14 0-7 20z"/></g>
+  <g fill="#FFD24D"><path d="M110 64l14 0-7 20z"/><path d="M290 70l14 0-7 20z"/><path d="M470 62l14 0-7 20z"/><path d="M830 62l14 0-7 20z"/><path d="M1010 64l14 0-7 20z"/></g>
+  <g fill="#4FD0F0"><path d="M160 68l14 0-7 20z"/><path d="M340 70l14 0-7 20z"/><path d="M520 58l14 0-7 20z"/><path d="M880 62l14 0-7 20z"/><path d="M1060 62l14 0-7 20z"/></g>
+</g>
+
+<!-- balloons -->
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/>
+  <g><line x1="1100" y1="150" x2="1108" y2="230" stroke="#fff" stroke-opacity=".7"/><ellipse cx="1100" cy="140" rx="13" ry="17" fill="url(#red)"/></g>
+  <g><line x1="1128" y1="160" x2="1108" y2="230" stroke="#fff" stroke-opacity=".7"/><ellipse cx="1128" cy="152" rx="13" ry="17" fill="url(#gold)"/></g>
+  <g><line x1="1082" y1="168" x2="1108" y2="230" stroke="#fff" stroke-opacity=".7"/><ellipse cx="1082" cy="160" rx="13" ry="17" fill="url(#blue)"/></g>
+</g>
+</svg>
